@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid65662",
+  "B": "/home/dev/feedback/uid65662",
+  "sha": "0a2c0319643de7322c41b8386f4876d070ea9529",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "sigstore",
+    "repo": "rekor",
+    "sha": "0a2c0319643de7322c41b8386f4876d070ea9529"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "rekor",
+    "cloneUrl": "https://github.com/RobertaWilde/rekor.git"
+  },
+  "at": "2026-12-03T02:12:56.871Z"
+}
